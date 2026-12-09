@@ -5,8 +5,8 @@ Currently Core Machine Learning, Computer Science, Mathematics, Algorithms, Fina
 
 Interested in Voice Agents, TTS, STT, Language models, Real time Data Driven projects
 
-Portfolio :
-Writings :
-Work :
+Portfolio : 
+Writings : 
+Work : 
 
 Languages : Python,C,C++
